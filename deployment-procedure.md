@@ -52,6 +52,7 @@ Create an account on [Safe Gnosis](https://safe.global/), set up a multi-address
 
 ***
 ### Step 6: Set up 'Royal Ties' on NFT resale
+A percentage of the sale of an NFT proof of Behavior transaction will be donated to the creators, it was agreed that a rate of 10% of the sale would be introduced.
 
 ***
 ### Step 7: Deploy the Djob-NFT SMART-CONTRACT: 
