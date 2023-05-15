@@ -24,11 +24,19 @@ Choose a name, a description and the following parameters:
 API key creation on [Alchemy](https://www.alchemy.com/)
 ***
 ### Step 2: AWS Secrets Manager / NFT Storage
-* Create an account on [NFT Storage ](https://nft.storage/)
+Here, NFT storage will allow us to upload the image for our NFT, and will provide an API key to ensure proper communication between the smarts contracts and the blockchain, the steps to follow are the following: 
 
-* Creating an API key
+
+* Create an account on [NFT Storage ](https://nft.storage/) witn an email or GitHub account
+
+* Ask for an API key
+![image](https://github.com/simeongug/Web3-deployement-procedure/assets/71648003/4a643fb2-4f92-4d90-98ec-d2b89afd49b0)
 
 * Upload the desired image
+![image](https://github.com/simeongug/Web3-deployement-procedure/assets/71648003/9a49b424-9e72-4df4-ab6a-12d392da9116)
+
+
+
 ***
 ### Step 3: METAMASK & Polygon
 Creation of 2 private keys for the 2 smart-contracts on the network**Polygon**, 
