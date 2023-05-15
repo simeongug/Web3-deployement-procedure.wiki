@@ -1,0 +1,126 @@
+# Deployment procedure
+***
+## Architecture
+
+![Diagramme sans nom drawio](https://github.com/simeongug/Web3-deployement-procedure/assets/71648003/230a4e6f-0e64-483a-9906-825006f82b60)
+
+***
+## Step-by-step procedure
+
+### Step 1: AWS Secrets Manager / Alchemy
+Create an APP on the [Alchemy Dashboard](https://dashboard.alchemy.com/)
+
+Alchemy is a Web3 platform dedicated to blockchain infrastructure. It provides essential tools for developing and deploying decentralised applications (dApps) on Polygon. Alchemy offers key services such as highly scalable and reliable APIs, access to real-time blockchain data, monitoring and debugging capabilities, as well as security and API key management features.
+
+When creating the app you must : 
+
+Choose a name, a description and the following parameters: 
+
+**Chain** : Polygon PoS
+
+**Network** : Polygon Mainnet
+
+API key creation on [Alchemy](https://www.alchemy.com/)
+***
+### Step 2: AWS Secrets Manager / NFT Storage
+* Create an account on [NFT Storage ](https://nft.storage/)
+
+* Creating an API key
+
+* Upload the desired image
+***
+### Step 3: METAMASK & Polygon
+Creation of 2 private keys for the 2 smart-contracts on the network**Polygon**, 
+
+* One for the smart contract : _Djob-Trustability_
+
+* One for the NFT creation smart contract: _Djob-NFT_.
+***
+### Step 4: $MATIC gas fee
+Supply of MATIC to the following addresses: 
+
+* **Djob-NFT**
+
+* **Djob-Trustability**
+
+* Deploy** (the 'parent' address that runs the scripts to deploy the smart contracts)
+
+***
+### Step 5: SAFE GNOSIS
+Create an account on [Safe Gnosis](https://safe.global/), set up a multi-address wallet to sign sensitive methods, to ensure system security.
+
+***
+### Step 6: Set up 'Royal Ties' on NFT resale
+
+***
+### Step 7: Deploy the Djob-NFT SMART-CONTRACT: 
+Command deployment on Hardhat network: 
+
+`npx hardhat run ./scripts/deployProofOfBehavior.js --network hardhat`
+
+Polygon network deployment command: 
+
+`npx hardhat run ./scripts/deployProofOfBehavior.js --network Polygon`
+
+***
+### Step 8: Test deployment: 
+
+Polygon network test command: 
+
+`npx hardhat verify [smart-contract address Djob-NFT] --network Polygon`
+
+Verify on [Polygon Scan ](https://polygonscan.com/): 
+Enter [smart-contract address Djob-NFT] and check that the transaction has been validated 
+
+***
+### Step 9: Proxy
+***
+### Step 10: Deployment of the Djob-Trustability SMART-CONTRACT
+
+Deployment command on the Hardhat network : 
+
+`npx hardhat run ./scripts/deploy.js --network hardhat`
+
+Command to clear the cache : 
+
+`npx hardhat clean`
+
+
+Command to deploy on the Polygon network: 
+
+`npx hardhat run ./scripts/deploy.js --network Polygon`
+
+***
+### Step 11: Deploy the proxy 
+***
+### Step 12: Transfer commands
+
+A. `./scripts/transfer_ownership.sh`
+
+
+B. `./scripts/transfer_admin_trust.sh`
+
+
+C. `./scripts/transfer_djob_ownership.sh`
+
+***
+### Step 13: Hardhat verify 
+***
+### Step 14: AWS Secrets 
+***
+### Step 15: AWS IT Infrastructure / update dependencies
+***
+### Step 16: AWS IT Infrastructure / create table 
+***
+### Step 17 Deploy via Git Lab 
+git pull
+
+`git tag`
+
+git push
+
+***
+### Step 18: AWS ECS
+***
+
+### Step 19: AWS Cloud watch
