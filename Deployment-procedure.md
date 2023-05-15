@@ -30,16 +30,20 @@ Here, NFT storage will allow us to upload the image for our NFT, and will provid
 * Create an account on [NFT Storage ](https://nft.storage/) witn an email or GitHub account
 
 * Ask for an API key
-![image](https://github.com/simeongug/Web3-deployement-procedure/assets/71648003/4a643fb2-4f92-4d90-98ec-d2b89afd49b0)
+
+![image](https://github.com/simeongug/Web3-deployement-procedure/assets/71648003/98c02edf-1c76-4410-86a2-160f0b9b3ce2)
 
 * Upload the desired image
-![image](https://github.com/simeongug/Web3-deployement-procedure/assets/71648003/9a49b424-9e72-4df4-ab6a-12d392da9116)
 
+![image](https://github.com/simeongug/Web3-deployement-procedure/assets/71648003/9a49b424-9e72-4df4-ab6a-12d392da9116)
 
 
 ***
 ### Step 3: METAMASK & Polygon
-Creation of 2 private keys for the 2 smart-contracts on the network**Polygon**, 
+Creation of 2 adresses on Polygon to obtain private keys for the 2 smart-contracts on the network**Polygon**, 
+
+
+![image](https://github.com/simeongug/Web3-deployement-procedure/assets/71648003/4831eb61-b7f6-452e-963a-df37226849ff)
 
 * One for the smart contract : _Djob-Trustability_
 
@@ -57,6 +61,9 @@ Supply of MATIC to the following addresses:
 ***
 ### Step 5: SAFE GNOSIS
 Create an account on [Safe Gnosis](https://safe.global/), set up a multi-address wallet to sign sensitive methods, to ensure system security.
+
+![image](https://github.com/simeongug/Web3-deployement-procedure/assets/71648003/f13b570c-9e18-428a-b021-90ea491fb94c)
+
 
 ***
 ### Step 6: Set up 'Royal Ties' on NFT resale
