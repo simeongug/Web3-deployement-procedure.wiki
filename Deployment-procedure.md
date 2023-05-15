@@ -50,13 +50,16 @@ Creation of 2 adresses on Polygon to obtain private keys for the 2 smart-contrac
 * One for the NFT creation smart contract: _Djob-NFT_.
 ***
 ### Step 4: $MATIC gas fee
-Supply of MATIC to the following addresses: 
+MATIC should be supplied to the following addresses: 
+
 
 * **Djob-NFT**
 
 * **Djob-Trustability**
 
-* Deploy** (the 'parent' address that runs the scripts to deploy the smart contracts)
+* **Deploy** (the 'parent' address that runs the scripts to deploy the smart contracts)
+
+Some transactions like signatures cost MATIC gas fees (most of them costs less than 0.02$, but it's still an amount to pay)
 
 ***
 ### Step 5: SAFE GNOSIS
@@ -64,7 +67,7 @@ Create an account on [Safe Gnosis](https://safe.global/), set up a multi-address
 
 ![image](https://github.com/simeongug/Web3-deployement-procedure/assets/71648003/f13b570c-9e18-428a-b021-90ea491fb94c)
 
-
+Link to your main SAFE GNOSIS address, 3 others addresses you trust, these 3 signature swill be needed to approve sensitive transactions/methods.
 ***
 ### Step 6: Set up 'Royal Ties' on NFT resale
 A percentage of the sale of an NFT proof of Behavior transaction will be donated to the creators, it was agreed that a rate of 10% of the sale would be introduced.
