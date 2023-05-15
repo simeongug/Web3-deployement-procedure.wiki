@@ -1,41 +1,41 @@
-### **Smart Contract** 
+### Smart Contract** 
 
-Un programme informatique auto-exécutable qui permet l'exécution de transactions automatiques et sécurisées entre deux parties. Il utilise la technologie blockchain pour enregistrer et valider les transactions de manière décentralisée.
+A self-executing computer program that allows automatic and secure transactions to be executed between two parties. It uses blockchain technology to record and validate transactions in a decentralised manner.
 
-### **Protocole**
+### Protocol**
 
-Un ensemble de règles et de procédures standardisées qui définissent comment les données sont transmises et échangées entre des ordinateurs. Les protocoles peuvent être utilisés pour des communications sur Internet, des échanges de crypto-monnaies, des transactions sur la blockchain, etc.
+A set of standardised rules and procedures that define how data is transmitted and exchanged between computers. Protocols can be used for Internet communications, crypto-currency exchanges, blockchain transactions, etc.
 
-### **Décentralisation**
+### Decentralisation**
 
-Une méthode de gestion qui permet à des parties prenantes de travailler ensemble en éliminant les intermédiaires et en transférant la prise de décision à un groupe plus large. Dans le contexte du Web3, la décentralisation se réfère souvent à l'utilisation de la blockchain pour créer un réseau où toutes les transactions sont vérifiées par les membres du réseau, plutôt que par une seule autorité centrale.
+A management method that allows stakeholders to work together by eliminating intermediaries and transferring decision making to a larger group. In the context of Web3, decentralisation often refers to the use of the blockchain to create a network where all transactions are verified by the members of the network, rather than by a single central authority.
 
-### **Consensus**
+### Consensus**
 
-Un processus par lequel les membres d'un réseau parviennent à un accord sur les transactions qui sont valides et qui doivent être enregistrées sur la blockchain. Cela garantit que toutes les transactions sont traitées de manière cohérente et transparente, sans intervention d'une autorité centrale.
+A process by which members of a network reach agreement on which transactions are valid and should be recorded on the blockchain. This ensures that all transactions are processed in a consistent and transparent manner, without the intervention of a central authority.
 
-### **NFT (Non Fungible Token)**
+### Non Fungible Token (NFT)
 
-: Un jeton non fongible, qui est une unité numérique unique et indivisible qui représente un actif numérique tel qu'une image, un fichier vidéo ou une musique. Les NFT sont généralement créés à l'aide de smart contracts et sont stockés sur la blockchain, ce qui leur confère une authenticité et une traçabilité.
+A non-fungible token, which is a unique and indivisible digital unit that represents a digital asset such as an image, video file or music. NFTs are usually created using smart contracts and are stored on the blockchain, giving them authenticity and traceability.
 
-### **Clés API**
+### API Keys**
 
-Une clé d'authentification qui permet à un développeur d'accéder à une API (interface de programmation d'application) pour utiliser les fonctionnalités d'un service tiers. Les clés API sont souvent utilisées pour accéder à des services Web tels que les services de stockage
+An authentication key that allows a developer to access an API (application programming interface) to use the functionality of a third-party service. API keys are often used to access web services such as storage services
 
-### **QDLB** 
+### QDLB** 
 
-(Quorum Distributed Ledger) : Une implémentation de la blockchain Ethereum qui permet la création de réseaux de blockchain privés pour les entreprises. Le Quorum Distributed Ledger est conçu pour fournir une confidentialité et une sécurité accrues aux entreprises qui utilisent la blockchain.
+(Quorum Distributed Ledger) : An implementation of the Ethereum blockchain that enables the creation of private blockchain networks for businesses. The Quorum Distributed Ledger is designed to provide increased privacy and security for businesses using the blockchain.
 
-### **Ledgers**
+### Ledgers**
 
-Un registre numérique qui enregistre toutes les transactions effectuées sur une blockchain. Le ledger est souvent considéré comme la pièce centrale de la blockchain, car il enregistre toutes les transactions en temps réel et garantit que toutes les parties ont une vision cohérente de l'état de la blockchain.
+A digital ledger that records all transactions made on a blockchain. The ledger is often considered the centerpiece of the blockchain, as it records all transactions in real time and ensures that all parties have a consistent view of the state of the blockchain.
 
-### **Script**
+**Script**
 
-Un code informatique qui est exécuté sur une blockchain pour valider les transactions et déterminer si elles sont valides. Les scripts sont généralement utilisés pour la création de smart contracts et permettent d'automatiser les transactions sur la blockchain.
+A computer code that is run on a blockchain to validate transactions and determine if they are valid. Scripts are typically used to create smart contracts and allow transactions to be automated on the blockchain.
 
 
-### **IPFS (InterPlanetary File System)**
+### IPFS (InterPlanetary File System)**
 
- Un protocole de stockage distribué qui permet de stocker et de partager des fichiers en utilisant une approche décentralisée. IPFS permet aux utilisateurs de stocker et de récupérer des fichiers sans dépendre d'un serveur centralisé et utilise la technologie de la blockchain pour garantir l'intégrité et la sécurité des fichiers stockés.
+ A distributed storage protocol that allows files to be stored and shared using a decentralised approach. IPFS allows users to store and retrieve files without relying on a centralized server and uses blockchain technology to ensure the integrity and security of stored files.
 
