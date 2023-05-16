@@ -2,8 +2,7 @@
 ***
 ## Architecture
 
-![Diagramme sans nom drawio (2)](https://github.com/simeongug/Web3-deployement-procedure/assets/71648003/7acdc0fd-b6e3-4d8a-8f2a-b16fab7c61ed)
-
+![Diagramme sans nom drawio (3)](https://github.com/simeongug/Web3-deployement-procedure/assets/71648003/95842980-4eab-435d-9bc5-f0a4ba4cf430)
 
 ***
 ## Step-by-step procedure
