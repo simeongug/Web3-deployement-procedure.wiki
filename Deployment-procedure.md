@@ -71,16 +71,20 @@ Some transactions like signatures cost MATIC gas fees (most of them costs less t
 ***
 ### Step 5: SAFE GNOSIS
 Create an account on [Safe Gnosis](https://safe.global/), set up a multi-address wallet to sign sensitive methods, to ensure system security.
+We'll call this address : `GNOSIS_SAFE_ADRESS`
 
 ![image](https://github.com/simeongug/Web3-deployement-procedure/assets/71648003/f13b570c-9e18-428a-b021-90ea491fb94c)
 
-Link to your main SAFE GNOSIS address, 3 others addresses you trust, these 3 signature swill be needed to approve sensitive transactions/methods.
+Link to your main SAFE GNOSIS address, 3 others addresses you trust, these 3 signatures will be needed to approve sensitive transactions/methods to ensure the integrity of the system.
 ***
 ### Step 6: Set up 'Royal Ties' on NFT resale
 A percentage of the sale of an NFT proof of Behavior transaction will be donated to the creators, it was agreed that a rate of 10% of the sale would be introduced.
+On the Blockchain repository, it correpsponds to the `FEE_BABSIS_POINT` and the `FEE_RECIPIENT` who must be delivered to the `GNOSIS_SAFE_ADRESS`
 
 ***
 ### Step 7: Deploy the Djob-NFT SMART-CONTRACT: 
+On the blockchain repository : 
+
 Command deployment on Hardhat network: 
 
 `npx hardhat run ./scripts/deployProofOfBehavior.js --network hardhat`
@@ -91,16 +95,19 @@ Polygon network deployment command:
 
 ***
 ### Step 8: Test deployment: 
+On the blockchain repository : 
 
 Polygon network test command: 
 
 `npx hardhat verify [smart-contract address Djob-NFT] --network Polygon`
 
-Verify on [Polygon Scan ](https://polygonscan.com/): 
-Enter [smart-contract address Djob-NFT] and check that the transaction has been validated 
-
 ***
-### Step 9: Proxy
+### Step 9: Verify as a Proxy
+
+Verify on [Polygon Scan ](https://polygonscan.com/): 
+Enter `[smart-contract address Djob-NFT]` and check that the transaction has been validated 
+
+
 ***
 ### Step 10: Deployment of the Djob-Trustability SMART-CONTRACT
 
@@ -111,7 +118,6 @@ Deployment command on the Hardhat network :
 Command to clear the cache : 
 
 `npx hardhat clean`
-
 
 Command to deploy on the Polygon network: 
 
@@ -132,12 +138,35 @@ C. `./scripts/transfer_djob_ownership.sh`
 
 ***
 ### Step 13: Hardhat verify 
+* Implementation with command : `scripts/get_address`
+
+* Proxy with command : `scripts/get_address`
+
+This is verified if there is a match between the adress
+
 ***
 ### Step 14: AWS Secrets 
+AWS Secrets has fields to fill : 
+
+* `Djob-NFT smart contract address`
+
+* `Djob-Trustability smart contract address`
+
+* `Proxy address (trustability)`
+
+
 ***
 ### Step 15: AWS IT Infrastructure / update dependencies
 ***
-### Step 16: AWS IT Infrastructure / create table 
+### Step 16: AWS IT Infrastructure / create table on QDLB
+Table need to be created : 
+
+* `check_web3_transactions`
+
+* `transactions`
+
+This is useful to store transactions in our database and use the retrieved data.
+
 ***
 ### Step 17 Deploy via Git Lab 
 git pull
