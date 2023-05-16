@@ -5,7 +5,7 @@
 ### Step 1: AWS Secrets Manager / Alchemy
 Create an APP on the [Alchemy Dashboard](https://dashboard.alchemy.com/)
 
-Alchemy is a Web3 platform dedicated to blockchain infrastructure. It provides essential tools for developing and deploying decentralised applications (dApps) on Polygon. Alchemy offers key services such as highly scalable and reliable APIs, access to real-time blockchain data, monitoring and debugging capabilities, as well as security and API key management features. We use it as a tool to deploy our process on Polygon.
+_Alchemy is a Web3 platform dedicated to blockchain infrastructure. It provides essential tools for developing and deploying decentralised applications (dApps) on Polygon. Alchemy offers key services such as highly scalable and reliable APIs, access to real-time blockchain data, monitoring and debugging capabilities, as well as security and API key management features._ We use it as a tool to deploy our process on Polygon.
 
 When creating the app, you must : 
 
