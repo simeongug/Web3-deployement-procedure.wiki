@@ -93,13 +93,13 @@ Add the `DEPLOYER_PRIVATE_KEY` to the .env that is the exported private key of t
 
 On the blockchain repository : 
 
-Command deployment on Hardhat network: 
-
-`npx hardhat run ./scripts/deployProofOfBehavior.js --network hardhat`
-
 Command to clear the cache : 
 
 `npx hardhat clean`
+
+Command deployment on Hardhat network: 
+
+`npx hardhat run ./scripts/deployProofOfBehavior.js --network hardhat`
 
 Polygon network deployment command: 
 
@@ -107,6 +107,7 @@ Polygon network deployment command:
 
 ***
 ### Step 8: Test deployment: 
+
 On the blockchain repository : 
 
 Polygon network test command: 
@@ -130,11 +131,11 @@ The `TOKEN_NAME` is a full name like "Djob Token" and `TOKEN_SYMBOL` a single wo
 
 Deployment command on the Hardhat network : 
 
-`npx hardhat run ./scripts/deploy.js --network hardhat`
-
 Command to clear the cache : 
 
 `npx hardhat clean`
+
+`npx hardhat run ./scripts/deploy.js --network hardhat`
 
 Command to deploy on the Polygon network: 
 
