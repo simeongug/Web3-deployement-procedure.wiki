@@ -49,6 +49,8 @@ Creation of 2 adresses on Polygon to obtain private keys for the 2 smart-contrac
 * One for the smart contract : _Djob-Trustability_
 
 * One for the NFT creation smart contract: _Djob-NFT_.
+
+Export these two privates keys (sensitive content) to AWS secret manager
 ***
 ### Step 4: $MATIC gas fees
 
