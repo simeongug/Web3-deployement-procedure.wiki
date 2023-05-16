@@ -72,14 +72,18 @@ We'll call this address : `GNOSIS_SAFE_ADRESS`
 Link to your main SAFE GNOSIS address, 3 others addresses you trust, these 3 signatures will be needed to approve sensitive transactions/methods to ensure the integrity of the system.
 ***
 ### Step 6: Set up 'Royal Ties' on NFT resale
+
 A percentage of the sale of an NFT proof of Behavior transaction will be donated to the creators, it was agreed that a rate of 10% of the sale would be introduced.
+
 On the Blockchain repository, it corresponds to the `FEE_BABSIS_POINT` and the `FEE_RECIPIENT` who must be delivered to the `GNOSIS_SAFE_ADRESS`
 
-Add a NFT_STORAGE_TOKEN env var that contain the nft storage api key, an ADMIN_NFT that equal the public address and a GNOSIS_SAFE_ADDRESS for the public address too
+Add a `NFT_STORAGE_TOKEN` env var that contain the nft storage api key,
+
+Add an `ADMIN_NFT` that equal the public address and a `GNOSIS_SAFE_ADDRESS` for the public address too
 
 In the .env of the root folder
 
-Add the DEPLOYER_PRIVATE_KEY to the .env that is the exported private key of the deployer account created before.
+Add the `DEPLOYER_PRIVATE_KEY` to the .env that is the exported private key of the deployer account created before.
 
 ***
 ### Step 7: Deploy the Djob-NFT SMART-CONTRACT: 
@@ -138,11 +142,11 @@ Command to deploy on the Polygon network:
 
 Set PROXY_ADDRESS in .env to the outputed "DJOBTokenUpgradeable - Proxy: <PROXY_ADDRESS >"
 
-npx hardhat run ./scripts/transfer_admin_trust.js --network Polygon
+npx hardhat run ./scripts/transfer_admin_trust.js --network polygon
 
-npx hardhat run ./scripts/transfer_djob_ownership.js --network Polygon
+npx hardhat run ./scripts/transfer_djob_ownership.js --network polygon
 
-npx hardhat run ./scripts/transfer_ownership.js --network Polygon
+npx hardhat run ./scripts/transfer_ownership.js --network polygon
 
 ***
 ### Step 13: Hardhat verify 
