@@ -73,7 +73,7 @@ Link to your main SAFE GNOSIS address, 3 others addresses you trust, these 3 sig
 ***
 ### Step 6: Set up 'Royal Ties' on NFT resale
 A percentage of the sale of an NFT proof of Behavior transaction will be donated to the creators, it was agreed that a rate of 10% of the sale would be introduced.
-On the Blockchain repository, it correpsponds to the `FEE_BABSIS_POINT` and the `FEE_RECIPIENT` who must be delivered to the `GNOSIS_SAFE_ADRESS`
+On the Blockchain repository, it corresponds to the `FEE_BABSIS_POINT` and the `FEE_RECIPIENT` who must be delivered to the `GNOSIS_SAFE_ADRESS`
 
 ***
 ### Step 7: Deploy the Djob-NFT SMART-CONTRACT: 
@@ -83,9 +83,13 @@ Command deployment on Hardhat network:
 
 `npx hardhat run ./scripts/deployProofOfBehavior.js --network hardhat`
 
+Command to clear the cache : 
+
+`npx hardhat clean`
+
 Polygon network deployment command: 
 
-`npx hardhat run ./scripts/deployProofOfBehavior.js --network Polygon`
+`npx hardhat run ./scripts/deployProofOfBehavior.js --network polygon`
 
 ***
 ### Step 8: Test deployment: 
@@ -93,7 +97,7 @@ On the blockchain repository :
 
 Polygon network test command: 
 
-`npx hardhat verify [smart-contract address Djob-NFT] --network Polygon`
+`npx hardhat verify [smart-contract address Djob-NFT] --network polygon`
 
 ***
 ### Step 9: Verify as a Proxy
@@ -118,10 +122,8 @@ Command to clear the cache :
 
 Command to deploy on the Polygon network: 
 
-`npx hardhat run ./scripts/deploy.js --network Polygon`
+`npx hardhat run ./scripts/deploy.js --network polygon`
 
-***
-### Step 11: Deploy the proxy 
 ***
 ### Step 12: Transfer commands
 
