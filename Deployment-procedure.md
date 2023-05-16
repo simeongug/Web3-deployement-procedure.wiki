@@ -24,7 +24,7 @@ Choose a name, a description and the following parameters:
 ![image](https://github.com/simeongug/Web3-deployement-procedure/assets/71648003/576a7251-8f2b-4a86-85f8-89a70d0e89c3)
 
 
-Once the APP created, we must ask for an Alchemy API key [Alchemy](https://www.alchemy.com/)
+Once the APP created, we must ask for an [Alchemy](https://www.alchemy.com/) API key 
 ![image](https://github.com/simeongug/Web3-deployement-procedure/assets/71648003/1a9957a3-c2d9-4f54-98f2-f09aa65bc029)
 
 
