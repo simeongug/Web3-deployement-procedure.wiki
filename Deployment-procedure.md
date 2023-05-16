@@ -11,9 +11,9 @@
 ### Step 1: AWS Secrets Manager / Alchemy
 Create an APP on the [Alchemy Dashboard](https://dashboard.alchemy.com/)
 
-Alchemy is a Web3 platform dedicated to blockchain infrastructure. It provides essential tools for developing and deploying decentralised applications (dApps) on Polygon. Alchemy offers key services such as highly scalable and reliable APIs, access to real-time blockchain data, monitoring and debugging capabilities, as well as security and API key management features.
+Alchemy is a Web3 platform dedicated to blockchain infrastructure. It provides essential tools for developing and deploying decentralised applications (dApps) on Polygon. Alchemy offers key services such as highly scalable and reliable APIs, access to real-time blockchain data, monitoring and debugging capabilities, as well as security and API key management features. We use it as a tool to deploy our process on Polygon.
 
-When creating the app you must : 
+When creating the app, you must : 
 
 Choose a name, a description and the following parameters: 
 
@@ -21,7 +21,14 @@ Choose a name, a description and the following parameters:
 
 **Network** : Polygon Mainnet
 
-API key creation on [Alchemy](https://www.alchemy.com/)
+![image](https://github.com/simeongug/Web3-deployement-procedure/assets/71648003/576a7251-8f2b-4a86-85f8-89a70d0e89c3)
+
+
+Once the APP created, we must ask for an Alchemy API key [Alchemy](https://www.alchemy.com/)
+![image](https://github.com/simeongug/Web3-deployement-procedure/assets/71648003/1a9957a3-c2d9-4f54-98f2-f09aa65bc029)
+
+
+
 ***
 ### Step 2: AWS Secrets Manager / NFT Storage
 Here, NFT storage will allow us to upload the image for our NFT, and will provide an API key to ensure proper communication between the smarts contracts and the blockchain, the steps to follow are the following: 
