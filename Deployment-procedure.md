@@ -5,7 +5,7 @@
 ### Step 1: AWS Secrets Manager / Alchemy
 Create an APP on the [Alchemy Dashboard](https://dashboard.alchemy.com/)
 
-_Alchemy is a Web3 platform dedicated to blockchain infrastructure. It provides essential tools for developing and deploying decentralised applications (dApps) on Polygon. Alchemy offers key services such as highly scalable and reliable APIs, access to real-time blockchain data, monitoring and debugging capabilities, as well as security and API key management features._ We use it as a tool to deploy our process on Polygon.
+_Alchemy is a Web3 platform dedicated to blockchain infrastructure. It provides essential tools for developing and deploying decentralized applications (dApps) on Polygon. Alchemy offers key services such as highly scalable and reliable APIs, access to real-time blockchain data, monitoring and debugging capabilities, as well as security and API key management features._ We use it as a tool to deploy our process on Polygon.
 
 When creating the app, you must : 
 
@@ -28,7 +28,7 @@ Once the APP created, we must ask for an [Alchemy](https://www.alchemy.com/) API
 Here, NFT storage will allow us to upload the image for our NFT, and will provide an API key to ensure proper communication between the smarts contracts and the blockchain, the steps to follow are the following: 
 
 
-* Create an account on [NFT Storage ](https://nft.storage/) witn an email or GitHub account
+* Create an account on [NFT Storage ](https://nft.storage/) with an email or GitHub account
 
 * Ask for an API key
 
@@ -86,7 +86,7 @@ In the .env of the root folder
 Add the `DEPLOYER_PRIVATE_KEY` to the .env that is the exported private key of the deployer account created before.
 
 ***
-### Step 7: Deploy the Djob-NFT SMART-CONTRACT: 
+### Step 7: Deployment of the Djob-NFT Smart-contract: 
 
 On the blockchain repository : 
 
@@ -119,7 +119,7 @@ Enter `[smart-contract address Djob-NFT]` and check that the transaction has bee
 ![image](https://github.com/simeongug/Web3-deployement-procedure/assets/71648003/a7cb1fe1-a65c-4ded-aa7a-56f5913e186f)
 
 ***
-### Step 10: Deployment of the Djob-Trustability SMART-CONTRACT
+### Step 10: Deployment of the Djob-Trustability Smart-contract
 
 Add `TOKEN_NAME`, `TOKEN_SYMBOL` to the env file. 
 
@@ -150,11 +150,12 @@ Set `PROXY_ADDRESS` in .env to the outputed "DJOBTokenUpgradeable - Proxy: <PROX
 
 ***
 ### Step 13: Hardhat verify 
+
 * Implementation with command : `scripts/get_address`
 
 * Proxy with command : `scripts/get_address`
 
-This is verified if there is a match between the adress
+This is verified if there is a match between the address
 
 ***
 ### Step 14: AWS Secrets 
@@ -171,6 +172,7 @@ AWS Secrets has fields to fill :
 ### Step 15: AWS IT Infrastructure / update dependencies
 ***
 ### Step 16: AWS IT Infrastructure / create table on QDLB
+
 Table need to be created : 
 
 * `check_web3_transactions`
@@ -181,11 +183,12 @@ This is useful to store transactions in our database and use the retrieved data.
 
 ***
 ### Step 17 Deploy via Git Lab 
-git pull
+
+`git pull`
 
 `git tag`
 
-git push
+`git push`
 
 ***
 ### Step 18: AWS ECS
