@@ -146,11 +146,11 @@ Command to deploy on the Polygon network:
 
 Set `PROXY_ADDRESS` in .env to the outputed "DJOBTokenUpgradeable - `Proxy: <PROXY_ADDRESS >`
 
-`npx hardhat run ./scripts/transfer_admin_trust.js --network polygon`
+`npx hardhat run ./scripts/transfert_admin_trust.js --network polygon`
 
-`npx hardhat run ./scripts/transfer_djob_ownership.js --network polygon`
+`npx hardhat run ./scripts/transfert_djob_ownership.js --network polygon`
 
-`npx hardhat run ./scripts/transfer_ownership.js --network polygon`
+`npx hardhat run ./scripts/transfert_ownership.js --network polygon`
 
 ***
 ### Step 13: Hardhat verify 
