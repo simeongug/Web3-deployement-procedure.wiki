@@ -50,7 +50,8 @@ Creation of 2 adresses on Polygon to obtain private keys for the 2 smart-contrac
 
 * One for the NFT creation smart contract: _Djob-NFT_.
 ***
-### Step 4: $MATIC gas fee
+### Step 4: $MATIC gas fees
+
 MATIC should be supplied to the following addresses: 
 
 
@@ -58,9 +59,9 @@ MATIC should be supplied to the following addresses:
 
 * **Djob-Trustability**
 
-* **Deploy** (the 'parent' address that runs the scripts to deploy the smart contracts)
+* **Deployer** (the 'parent' address that runs the scripts to deploy the smart contracts)
 
-Some transactions like signatures cost MATIC gas fees (most of them costs less than 0.02$, but it's still an amount to pay)
+Some transactions like signatures cost MATIC gas fees (most of them costs less than $0.02, but it's still an amount to pay)
 
 ***
 ### Step 5: SAFE GNOSIS
@@ -77,7 +78,7 @@ A percentage of the sale of an NFT proof of Behavior transaction will be donated
 
 On the Blockchain repository, it corresponds to the `FEE_BABSIS_POINT` and the `FEE_RECIPIENT` who must be delivered to the `GNOSIS_SAFE_ADRESS`
 
-Add a `NFT_STORAGE_TOKEN` env var that contain the nft storage api key,
+Add a `NFT_STORAGE_TOKEN` env var that contain the NFT storage API key,
 
 Add an `ADMIN_NFT` that equal the public address and a `GNOSIS_SAFE_ADDRESS` for the public address too
 
@@ -140,7 +141,7 @@ Command to deploy on the Polygon network:
 ***
 ### Step 12: Transfer commands
 
-Set `PROXY_ADDRESS` in .env to the outputed "DJOBTokenUpgradeable - Proxy: <PROXY_ADDRESS >"
+Set `PROXY_ADDRESS` in .env to the outputed "DJOBTokenUpgradeable - `Proxy: <PROXY_ADDRESS >`
 
 `npx hardhat run ./scripts/transfer_admin_trust.js --network polygon`
 
