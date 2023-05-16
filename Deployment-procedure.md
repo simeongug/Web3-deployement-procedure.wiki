@@ -105,7 +105,10 @@ Polygon network test command:
 ### Step 9: Verify as a Proxy
 
 Verify on [Polygon Scan ](https://polygonscan.com/): 
-Enter `[smart-contract address Djob-NFT]` and check that the transaction has been validated 
+Enter `[smart-contract address Djob-NFT]` and check that the transaction has been validated and contract has to be marked as a 'proxy'
+
+![image](https://github.com/simeongug/Web3-deployement-procedure/assets/71648003/a7cb1fe1-a65c-4ded-aa7a-56f5913e186f)
+
 
 
 ***
