@@ -75,8 +75,15 @@ Link to your main SAFE GNOSIS address, 3 others addresses you trust, these 3 sig
 A percentage of the sale of an NFT proof of Behavior transaction will be donated to the creators, it was agreed that a rate of 10% of the sale would be introduced.
 On the Blockchain repository, it corresponds to the `FEE_BABSIS_POINT` and the `FEE_RECIPIENT` who must be delivered to the `GNOSIS_SAFE_ADRESS`
 
+Add a NFT_STORAGE_TOKEN env var that contain the nft storage api key, an ADMIN_NFT that equal the public address and a GNOSIS_SAFE_ADDRESS for the public address too
+
+In the .env of the root folder
+
+Add the DEPLOYER_PRIVATE_KEY to the .env that is the exported private key of the deployer account created before.
+
 ***
 ### Step 7: Deploy the Djob-NFT SMART-CONTRACT: 
+
 On the blockchain repository : 
 
 Command deployment on Hardhat network: 
@@ -107,10 +114,12 @@ Enter `[smart-contract address Djob-NFT]` and check that the transaction has bee
 
 ![image](https://github.com/simeongug/Web3-deployement-procedure/assets/71648003/a7cb1fe1-a65c-4ded-aa7a-56f5913e186f)
 
-
-
 ***
 ### Step 10: Deployment of the Djob-Trustability SMART-CONTRACT
+
+Add TOKEN_NAME, TOKEN_SYMBOL to the env file. 
+
+The TOKEN_NAME is a full name like "Djob Token" and TOKEN_SYMBOL an single word like DJOB
 
 Deployment command on the Hardhat network : 
 
@@ -127,13 +136,13 @@ Command to deploy on the Polygon network:
 ***
 ### Step 12: Transfer commands
 
-A. `./scripts/transfer_ownership.sh`
+Set PROXY_ADDRESS in .env to the outputed "DJOBTokenUpgradeable - Proxy: <PROXY_ADDRESS >"
 
+npx hardhat run ./scripts/transfer_admin_trust.js --network Polygon
 
-B. `./scripts/transfer_admin_trust.sh`
+npx hardhat run ./scripts/transfer_djob_ownership.js --network Polygon
 
-
-C. `./scripts/transfer_djob_ownership.sh`
+npx hardhat run ./scripts/transfer_ownership.js --network Polygon
 
 ***
 ### Step 13: Hardhat verify 
@@ -145,14 +154,14 @@ This is verified if there is a match between the adress
 
 ***
 ### Step 14: AWS Secrets 
-AWS Secrets has fields to fill : 
 
-* `Djob-NFT smart contract address`
+AWS Secrets has fields to fill :
 
-* `Djob-Trustability smart contract address`
+* gnosis-safe-address: Gnosis safe address
 
-* `Proxy address (trustability)`
+* trust-contract-address: Djob-Trustability smart contract address
 
+* nft-contract-address: Djob-token contract address
 
 ***
 ### Step 15: AWS IT Infrastructure / update dependencies
