@@ -121,9 +121,9 @@ Enter `[smart-contract address Djob-NFT]` and check that the transaction has bee
 ***
 ### Step 10: Deployment of the Djob-Trustability SMART-CONTRACT
 
-Add TOKEN_NAME, TOKEN_SYMBOL to the env file. 
+Add `TOKEN_NAME`, `TOKEN_SYMBOL` to the env file. 
 
-The TOKEN_NAME is a full name like "Djob Token" and TOKEN_SYMBOL an single word like DJOB
+The `TOKEN_NAME` is a full name like "Djob Token" and `TOKEN_SYMBOL` a single word like DJOB
 
 Deployment command on the Hardhat network : 
 
@@ -140,13 +140,13 @@ Command to deploy on the Polygon network:
 ***
 ### Step 12: Transfer commands
 
-Set PROXY_ADDRESS in .env to the outputed "DJOBTokenUpgradeable - Proxy: <PROXY_ADDRESS >"
+Set `PROXY_ADDRESS` in .env to the outputed "DJOBTokenUpgradeable - Proxy: <PROXY_ADDRESS >"
 
-npx hardhat run ./scripts/transfer_admin_trust.js --network polygon
+`npx hardhat run ./scripts/transfer_admin_trust.js --network polygon`
 
-npx hardhat run ./scripts/transfer_djob_ownership.js --network polygon
+`npx hardhat run ./scripts/transfer_djob_ownership.js --network polygon`
 
-npx hardhat run ./scripts/transfer_ownership.js --network polygon
+`npx hardhat run ./scripts/transfer_ownership.js --network polygon`
 
 ***
 ### Step 13: Hardhat verify 
